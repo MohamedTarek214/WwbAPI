@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoursesApi", "CoursesApi\CoursesApi.csproj", "{850D9380-1BD4-4F9E-A6D3-595977C82103}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{850D9380-1BD4-4F9E-A6D3-595977C82103}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{850D9380-1BD4-4F9E-A6D3-595977C82103}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{850D9380-1BD4-4F9E-A6D3-595977C82103}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{850D9380-1BD4-4F9E-A6D3-595977C82103}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B9EAAB3-B471-4858-A347-3604656E36D5}
+	EndGlobalSection
+EndGlobal
