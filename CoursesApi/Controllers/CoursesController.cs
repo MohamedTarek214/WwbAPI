@@ -83,6 +83,8 @@ namespace CoursesApi.Controllers
             _context.SaveChanges();
 
             return Ok(_context.Courses.ToList());
+
+
         }
     }
 }
